@@ -32,13 +32,15 @@ Para isso, no VirtualBox, Mudaremos o Adaptador de rede para <b>Placa de Rede Ex
 Utilizarei também uma Máquina Virtual com Kali Linux para executar os testes.
 
 ## 4. Ferramentas Utilizadas
-
-
-
+<ul>
+  <li><a href="https://nmap.org/">NMAP</a> ("Network Mapper") - Vamos utilizar ele para descobrir quais são os serviços disponiveis do nosso alvo </li>
+  <li><a href="https://www.kali.org/tools/medusa/">Medusa</a> - Esta é a ferramenta de Ataque de Força-Bruta para testar varios logins de usuário e senha possiveis</li>
+  <li><a href="https://labs.portcullis.co.uk/tools/enum4linux/">enum4linux</a> - Ele serve para enumerar informações de sistemas Windows e Samba.</li>
+</ul>
 
 ## 5. Metodologia
+<!--<img width="478" height="173" alt="image" src="https://github.com/user-attachments/assets/65c444d0-bca5-4c26-8695-25a674621617" />-->
 
-<img width="478" height="173" alt="image" src="https://github.com/user-attachments/assets/65c444d0-bca5-4c26-8695-25a674621617" />
 
 ## 6. Testes de Segurança
 ### 6.1. FTP
