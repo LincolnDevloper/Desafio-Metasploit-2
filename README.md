@@ -35,7 +35,10 @@ Utilizarei também uma Máquina Virtual com Kali Linux para executar os testes.
 
 
 
+
 ## 5. Metodologia
+
+<img width="478" height="173" alt="image" src="https://github.com/user-attachments/assets/65c444d0-bca5-4c26-8695-25a674621617" />
 
 ## 6. Testes de Segurança
 ### 6.1. FTP
