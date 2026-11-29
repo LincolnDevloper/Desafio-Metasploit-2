@@ -1,1 +1,51 @@
 # Desafio-Metasploit-2
+
+## 1. Introdução
+
+Neste desafio eu irei simular ataques de força bruta em um laboratório vunerável configurado em um ambiente controlado, e documentar o passo a passo a seguir 
+
+## 2. Objetivos
+
+Antes de começarmos atacar algo, primeiros precisamos analisar e investigar o terreno antes de enviar nossas tropas aliadas, ou seja, precisamos descobrir com quem estamos lidando: com uma empresa, uma instituição pública, uma residência ou um orgão público.
+
+Como estamos acessando tal sistema: Seja interagindo com uma página web, acessando um wifi ou pedindo uma pizza por uma tela de pedidos no shopping.
+
+E com base nisso podemos nos fazer diversas perguntas: Qual será o modelo de sistema desse dispositivo? Qual será o endereço de rede dele? E se ele tiver outros serviços além da página web?
+
+Então neste laboratório Irei documentar tudo, desde de o reconhecimento até o login validado.
+
+## 3. Ambiente de Laboratório
+
+Para a simulação, eu usarei uma máquina virtual propositalmente vunerável, popularmente conhecida como Metasploitable 2, um ambiente de teste projetado para testar vulnerabilidades comuns de forma segura e local.
+
+<img width="1442" height="802" alt="image" src="https://github.com/user-attachments/assets/6d7bb6e4-4997-4ab8-8f0a-316a62aac06e" />
+
+Link para Download: https://sourceforge.net/projects/metasploitable/<br>
+Documentação: https://docs.rapid7.com/metasploit/metasploitable-2/
+
+E para a minha total segurança, eu irei isolar a rede do laboratório da minha rede pessoal, garantindo que tenhamos uma rede local privada sem conexão com a rede internet e com a minha rede residencial.
+
+Para isso, no VirtualBox, Mudaremos o Adaptador de rede para <b>Placa de Rede Exclusiva de hospedeiro (host-only)</b>
+
+<img width="932" height="527" alt="Configuração-de-rede-01" src="https://github.com/user-attachments/assets/a882d041-89a2-4526-9853-e61812bf46af" />
+
+Utilizarei também uma Máquina Virtual com Kali Linux para executar os testes.
+
+## 4. Ferramentas Utilizadas
+
+
+
+## 5. Metodologia
+
+## 6. Testes de Segurança
+### 6.1. FTP
+### 6.2. DVWA
+### 6.3. SMB
+
+## 7. Resultados
+
+## 8. Recomendações de Mitigação
+
+## 9. Conclusão
+
+## 10. Referências
