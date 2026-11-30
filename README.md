@@ -18,7 +18,7 @@ Então neste laboratório Irei documentar tudo, desde de o reconhecimento até o
 
 Para a simulação, eu usarei uma máquina virtual propositalmente vunerável, popularmente conhecida como Metasploitable 2, um ambiente de teste projetado para testar vulnerabilidades comuns de forma segura e local.
 
-<img width="1442" height="802" alt="image" src="https://github.com/user-attachments/assets/6d7bb6e4-4997-4ab8-8f0a-316a62aac06e" />
+<img width="100%" height="500" alt="image" src="https://github.com/user-attachments/assets/6d7bb6e4-4997-4ab8-8f0a-316a62aac06e" />
 
 Link para Download: https://sourceforge.net/projects/metasploitable/<br>
 Documentação: https://docs.rapid7.com/metasploit/metasploitable-2/
@@ -27,7 +27,7 @@ E para a minha total segurança, eu irei isolar a rede do laboratório da minha 
 
 Para isso, no VirtualBox, Mudaremos o Adaptador de rede para <b>Placa de Rede Exclusiva de hospedeiro (host-only)</b>
 
-<img width="932" height="527" alt="Configuração-de-rede-01" src="https://github.com/user-attachments/assets/a882d041-89a2-4526-9853-e61812bf46af" />
+<img width="100%" height="500" alt="Configuração-de-rede-01" src="https://github.com/user-attachments/assets/a882d041-89a2-4526-9853-e61812bf46af" />
 
 Utilizarei também uma Máquina Virtual com Kali Linux para executar os testes.
 
@@ -39,15 +39,41 @@ Utilizarei também uma Máquina Virtual com Kali Linux para executar os testes.
 </ul>
 
 ## 5. Metodologia
-<!--<img width="478" height="173" alt="image" src="https://github.com/user-attachments/assets/65c444d0-bca5-4c26-8695-25a674621617" />-->
-> Primeiro iremos dar um **ping** na máquina alvo testar sua conectividade com a nossa.
-<br>
-<code>ping -c 3 192.168.1.6</code>
-<img width="322" height="101" alt="image" src="https://github.com/user-attachments/assets/eff8bc6c-d378-4cb3-ba31-a48dcc477eef" />
+<!---->
+Primeiro iremos dar um **ping** na máquina alvo testar sua conectividade com a nossa.
 
+<img width="100%" height="500" alt="image" src="https://github.com/user-attachments/assets/eff8bc6c-d378-4cb3-ba31-a48dcc477eef" />
+
+```apache
+ping -c 3 192.168.1.6
+```
+
+<hr>
+
+E após confirmamos que a máquina está ativa na rede, precisamos investigar mais sobre o nosso alvo fazendo um scan de Enumeração de serviços, e para isso utilizaremos o **NMAP**:
+
+<img width="100%" height="500" alt="image" src="https://github.com/user-attachments/assets/65c444d0-bca5-4c26-8695-25a674621617" />
+
+
+```apache
+nmap -sV -p 21,22,80,445,139 192.168.1.6
+```
+
+<img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/6fb1009d-c888-4609-9504-3cc4191f61af" />
+
+<hr>
+
+Fizemos a etapa do reconhecimento do alvo, descobrimos portas abertas e suas respectivas versões, o endereço MAC da máquina e o Sistema operacionl Linux. Já podemos começar os testes.
 
 ## 6. Testes de Segurança
 ### 6.1. FTP
+
+Vamos utilizar o Medusa para acessar o serviço FTP:
+
+```apache
+medusa -h 192.168.1.6 -U users.txt -P pass.txt -M ftp -t 6 | grep "sucess"
+```
+
 ### 6.2. DVWA
 ### 6.3. SMB
 
