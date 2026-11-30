@@ -43,6 +43,8 @@ Utilizarei também uma Máquina Virtual com Kali Linux para executar os testes.
 > Primeiro iremos dar um **ping** na máquina alvo testar sua conectividade com a nossa.
 <br>
 <code>ping -c 3 192.168.1.6</code>
+<img width="322" height="101" alt="image" src="https://github.com/user-attachments/assets/eff8bc6c-d378-4cb3-ba31-a48dcc477eef" />
+
 
 ## 6. Testes de Segurança
 ### 6.1. FTP
