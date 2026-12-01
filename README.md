@@ -4,6 +4,20 @@ Projeto educacional do bootcamp Santander — Cibersegurança do Zero à Prátic
 
 > **Escopo:** exclusivamente máquinas próprias de laboratório. Os registros de reconhecimento são preservados; os cenários de autenticação sem evidências são apresentados como estudo teórico, modalidade prevista no enunciado do desafio.
 
+## Sumário
+
+- [Objetivos](#1-objetivos)
+- [Ambiente de laboratório](#2-ambiente-de-laboratório)
+- [Ferramentas](#3-ferramentas)
+- [Metodologia](#4-metodologia)
+- [Cenários de auditoria](#5-cenários-de-auditoria)
+- [Resultados e limitações](#6-resultados-e-limitações)
+- [Recomendações de mitigação](#7-recomendações-de-mitigação)
+- [Conclusão](#8-conclusão)
+- [Referências](#9-referências)
+
+**Material complementar:** [Matriz de validação defensiva](docs/matriz-de-validacao.md).
+
 ## 1. Objetivos
 
 - Configurar um laboratório virtual isolado.
@@ -90,6 +104,8 @@ As associações são convencionais, não uma transcrição dos resultados. Port
 | Ataque de dicionário | Uso de candidatos previamente definidos |
 | Password spraying | Tentativa de poucas senhas contra várias contas |
 
+O [MITRE ATT&CK](https://attack.mitre.org/techniques/T1110/) classifica a tentativa de adivinhar senhas como T1110.001 e o password spraying como T1110.003. Essas categorias auxiliam a organização dos cenários e dos controles defensivos.
+
 Uma avaliação controlada utiliza contas fictícias, escopo delimitado, limites de tentativas, critérios de interrupção e registro de eventos. Wordlists de laboratório devem conter apenas exemplos sintéticos, nunca credenciais reais ou vazadas.
 
 ### 5.2. FTP
@@ -154,7 +170,7 @@ Não foram realizados novos testes nas VMs durante esta revisão. Não há base 
 | Média | Monitoramento | Logs e alertas por conta e origem |
 | Média | Menor privilégio | Permissões |
 
-As prioridades são qualitativas, não uma classificação de vulnerabilidades confirmadas ou CVSS.
+As prioridades são qualitativas, não uma classificação de vulnerabilidades confirmadas ou CVSS. A [matriz de validação defensiva](docs/matriz-de-validacao.md) detalha o comportamento esperado dos controles e quais evidências devem ser registradas.
 
 ## 8. Conclusão
 
@@ -164,6 +180,8 @@ Uma auditoria deve separar hipóteses, evidências e conclusões. O reconhecimen
 
 ## 9. Referências
 
+- [Kali Linux — documentação](https://www.kali.org/docs/)
+- [GitHub — documentação de Markdown](https://docs.github.com/pt/get-started/writing-on-github)
 - [Rapid7 — Metasploitable 2](https://docs.rapid7.com/metasploit/metasploitable-2/)
 - [Metasploitable — download](https://sourceforge.net/projects/metasploitable/)
 - [Kali Linux — Medusa](https://www.kali.org/tools/medusa/)
